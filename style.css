@@ -18,7 +18,7 @@ body {
   margin: 0 auto;
   width: 921px;
 
-  /* border: solid; */
+
 }
 .navber {
   display: flex;
@@ -80,7 +80,6 @@ a {
 
 /* mein */
 .mainn-card-header {
-  border: solid;
 
   margin: 10% auto;
 
